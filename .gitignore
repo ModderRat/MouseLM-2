@@ -1,0 +1,12 @@
+.DS_Store
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+checkpoints/
+data/
+logs/
+.cache/
+.huggingface/
